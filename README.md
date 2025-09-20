@@ -1,9 +1,8 @@
-
 # 📘 Учебный проект: Архиватор строк (C# / .NET)
 
 ## Задача
 
-Нужно реализовать **простейший архиватор методом RLE** (Run-Length Encoding).  
+Нужно реализовать **простейший архиватор методом RLE** (Run-Length Encoding).
 Архиватор должен уметь работать со строками.
 
 Пример:
@@ -20,15 +19,15 @@
 
 В файле `Archiver.cs` уже заготовлены методы с комментариями:
 
-* `CompressString(string input) -> string`  
-  Сжимает строку методом RLE.  
+* `CompressString(string input) -> string`
+  Сжимает строку методом RLE.
   ⚠️ Нужно использовать вспомогательный метод `WriteRun` и `StringBuilder`.
 
-* `DecompressString(string compressed) -> string`  
+* `DecompressString(string compressed) -> string`
   Разжимает строку, восстановленную из RLE-формата.
 
-* `WriteRun(StringBuilder output, char symbol, int count)`  
-  Записывает в выходной буфер пару `(count, symbol)` с учётом экранирования.  
+* `WriteRun(StringBuilder output, char symbol, int count)`
+  Записывает в выходной буфер пару `(count, symbol)` с учётом экранирования.
   Например:
 
 ```
@@ -74,5 +73,3 @@ dotnet test Archiver.csproj
 ## 📚 Дополнительные материалы
 
 * [Run-Length Encoding (wiki)](https://ru.wikipedia.org/wiki/Кодирование_длин_серий)
-
-
