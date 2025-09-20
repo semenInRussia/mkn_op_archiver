@@ -34,13 +34,13 @@
 ```
 count=3, symbol='a' → "3a"
 count=1, symbol='b' → "b"
-````
+```
 
 Твоя задача — реализовать эти методы вместо:
 
 ```csharp
 throw new NotImplementedException("implement me");
-````
+```
 
 ---
 
@@ -48,7 +48,6 @@ throw new NotImplementedException("implement me");
 
 Для проверки написан файл `ArchiverTests.cs`.
 Мы используем библиотеку **NUnit**.
-
 Тесты включают:
 
 * Юнит-тесты для строковых функций (`CompressString`, `DecompressString`).
